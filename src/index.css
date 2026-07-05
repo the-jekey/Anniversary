@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    margin:0;
+    overflow-x:hidden;
+    min-height:100%;
+   background:radial-gradient(circle at top, #FFE4EC 0%, transparent 50%),linear-gradient(to bottom,#FFF8F6,#FFECEC);
+    font-family:'Poppins',sans-serif;
+}
+
+h1,h2,h3{
+    font-family:'Playfair Display',serif;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+::-webkit-scrollbar{
+    display:none;
+}
